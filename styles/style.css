@@ -1,4 +1,4 @@
-/* Общие */
+/* ========== БАЗОВЫЕ СТИЛИ ========== */
 .address {
   display: flex;
   flex-direction: column;
@@ -11,10 +11,10 @@
 .overlay {
   position: absolute;
   inset: 0;
-  background-color: rgba(0, 0, 0, 0.5);
+  background-color: rgba(0, 0, 0, 0.6);
 }
 
-/* Шапка */
+/* ========== ШАПКА ========== */
 .header {
   display: grid;
   grid-template-columns: 1fr min-content 1fr;
@@ -25,6 +25,8 @@
 .header__links-list {
   display: flex;
   gap: 32px;
+  margin: 0;
+  padding: 0;
 }
 
 .header__links-list-item {
@@ -51,7 +53,7 @@
   justify-self: end;
 }
 
-/* Обложка */
+/* ========== ОБЛОЖКА ========== */
 .cover {
   position: relative;
   display: flex;
@@ -98,7 +100,7 @@
 
 .cover__description-text {
   font-size: 22px;
-  line-height: 1.27;
+  line-height: 1;
   word-spacing: 14px;
   text-transform: uppercase;
 }
@@ -109,7 +111,7 @@
   background-color: transparent;
   color: #fff;
   font-size: 22px;
-  line-height: 1.27;
+  line-height: 1;
   text-transform: uppercase;
   cursor: pointer;
 }
